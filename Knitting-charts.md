@@ -44,3 +44,6 @@ The final square is here:
 ![knit square](https://images4-g.ravelrycache.com/uploads/Yngvild/149865251/IMG_0730_medium2.JPG)
 
 and the project can be seen on Ravelry: [Star Trek afghan](https://ravel.me/Yngvild/sb)
+
+Note that I sketched the squares on paper then scanned them in or photographed them. Then I brought them into gimp
+for the colorfill and the scaling to the required number of pixels (90x124).
